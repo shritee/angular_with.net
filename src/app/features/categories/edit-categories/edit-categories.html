@@ -1,0 +1,25 @@
+
+<div class="container">
+<body>
+    <form action="" [formGroup]="editForm">
+    <div class="mb-3">
+        <label for="category-name" class="form-label">ID</label>
+        <input type="text" class="form-control" id="category-name" [value]="category()?.id" readonly>
+    </div>
+    <div class="mb-3">
+        <label for="category-name" class="form-label">Category Name</label>
+        <input type="text" class="form-control" id="category-name" formControlName="name" placeholder="Enter category name">
+    </div>
+    <div class="mb-3">
+        <label for="URL-handle" class="form-label">URL Handle</label>
+        <input type="text" class="form-control" id="URL-handle" formControlName="urlHandle" placeholder="Enter URL handle">
+    </div>
+</form>
+</body>
+<footer>
+    <div class="d-flex justify-content-end gap-2">
+        <button type="button" class="btn btn-secondary">Close</button>
+        <button type="button" class="btn btn-primary" >Save changes</button>
+    </div>
+</footer>
+</div>
