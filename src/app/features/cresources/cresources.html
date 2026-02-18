@@ -5,3 +5,7 @@
 <button (click)="handleIncrement()">Increment</button>
 {{counter |async}}
 <button (click)="handleDecrement()">Decrement</button>
+{{loading$|async}}
+@for (item of category$ |async; track $index) {
+    <li>{{item.id}}</li>
+}

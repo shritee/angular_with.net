@@ -33,9 +33,9 @@ export class CategoryServices {
   getListofCategoriesusingToSignal(){
     return toSignal(this.http.get(`${env.baseURL}/api/categories`),{initialValue:[]})
   }
-// getListOfCategories(){
-//     return this.http.get(`${env.baseURL}/api/categories`);
-//   }
+getListOfCategoriesNgrx(){
+    return this.http.get(`${env.baseURL}/api/categories`);
+  }
 //   getCategoriesById(id:any):Observable<any>{
 //     return this.http.get(`${env.baseURL}/api/categories/${id}`)
 //   }
